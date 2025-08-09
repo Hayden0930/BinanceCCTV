@@ -1,0 +1,712 @@
+2025-08-01 11:00:40.671 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-08-01 11:00:40.727 INFO  c.t.c.b.BinanceCopyLeaderApplication - Starting BinanceCopyLeaderApplication using Java 21.0.8 with PID 2698 (/Users/thexigner/dev/BinanceCCTV/build/classes/java/main started by thexigner in /Users/thexigner/dev/BinanceCCTV)
+2025-08-01 11:00:40.728 INFO  c.t.c.b.BinanceCopyLeaderApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 11:00:41.565 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-08-01 11:00:41.567 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-01 11:00:41.568 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-08-01 11:00:41.613 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-01 11:00:42.159 INFO  c.t.c.b.helper.BinanceApiHelper - Binance 시간 offset: 31ms
+2025-08-01 11:00:42.592 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-08-01 11:00:42.613 INFO  c.t.c.b.BinanceCopyLeaderApplication - Started BinanceCopyLeaderApplication in 2.524 seconds (process running for 2.892)
+2025-08-01 11:00:42.615 INFO  c.t.c.b.BinanceCopyLeaderApplication - 🚀 Binance Copy Leader 시작
+2025-08-01 11:00:42.615 INFO  c.t.c.b.BinanceCopyLeaderApplication - 📊 설정 정보:
+2025-08-01 11:00:42.615 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 목표 수익률: 0.40%
+2025-08-01 11:00:42.615 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 손절률: 100.00%
+2025-08-01 11:00:42.616 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 급락 추세 감지: 비활성화
+2025-08-01 11:00:42.616 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 레버리지: 10배
+2025-08-01 11:00:42.616 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 수수료율: 0.100%
+2025-08-01 11:01:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:01:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:03:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:03:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:05:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:06:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:07:00.016 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:08:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:09:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:10:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:11:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:12:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:13:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:14:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:15:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:16:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:17:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:17:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:19:00.015 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:20:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:21:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:22:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:23:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:24:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:25:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:26:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:27:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:27:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:29:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:30:00.627 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:31:00.067 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:32:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:33:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:34:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:35:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:36:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:37:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:38:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:39:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:40:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:41:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:42:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:43:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:44:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:45:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:46:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:47:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:48:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:49:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:50:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:51:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:52:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:53:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:54:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:55:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:56:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:57:00.024 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:58:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 11:59:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:00:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:01:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:02:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:03:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:04:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:05:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:06:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:07:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:08:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:09:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:10:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:11:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:12:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:13:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:14:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:15:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:16:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:17:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:18:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:19:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:20:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:21:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:22:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:23:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:24:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:25:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:26:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:27:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:28:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:29:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:30:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:31:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:32:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:33:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:34:00.019 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:35:00.006 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:36:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:37:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:38:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:39:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:40:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:41:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:42:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:43:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:44:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:45:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:46:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:47:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:48:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:49:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:50:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:51:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:52:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:53:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:54:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:55:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:56:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:57:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:58:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 12:59:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 13:00:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 13:01:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 13:17:21.071 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 13:18:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 13:33:55.488 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 13:34:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 13:35:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 13:36:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 13:37:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 13:38:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 13:39:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 13:40:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 13:41:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 13:42:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 13:55:24.079 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 13:56:00.006 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 13:57:00.007 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 13:58:00.007 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 13:59:00.007 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:00:00.007 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:01:00.007 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:02:00.008 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:03:00.008 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:04:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:05:00.008 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:06:00.046 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:07:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:08:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:09:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:10:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:11:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:12:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:13:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:14:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:15:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:16:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:17:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:18:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:18:59.977 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:20:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:21:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:22:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:23:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:24:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:25:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:26:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:27:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:28:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:29:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:30:00.563 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:31:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:32:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:33:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:34:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:35:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:36:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:37:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:38:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:39:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:40:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:41:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:42:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:43:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:44:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:45:00.674 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:46:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:47:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:48:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:48:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:50:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:51:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:52:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:53:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:54:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:55:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:56:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:57:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:58:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 14:59:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:00:00.570 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:01:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:02:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:03:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:04:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:05:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:05:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:07:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:08:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:09:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:10:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:11:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:12:20.375 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:13:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:14:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:15:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:15:21.047 INFO  c.t.c.b.s.BinanceFutureTradeService - ✅ RSI 진입 조건 만족 [HYPEUSDT] - RSI: {:.1f}, 저점상승: 24.79087452471471
+2025-08-01 15:16:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:16:00.208 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1858, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:17:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:17:00.212 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1760, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:18:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:18:00.206 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.3109, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:19:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:19:00.196 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.2878, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:20:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:20:00.209 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1790, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:21:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:21:00.215 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1266, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:22:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:22:00.229 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1520, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:23:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:23:00.360 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1940, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:24:10.436 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:24:10.678 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1299, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:25:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:25:00.195 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1360, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:26:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:26:00.230 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1782, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:27:00.021 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:27:00.305 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1160, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:28:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:28:00.212 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1088, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:29:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:29:00.205 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.0944, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:30:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:30:00.218 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.0266, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:31:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:31:00.212 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.9715, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:32:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:32:00.221 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8630, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:33:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:33:00.219 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8429, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:34:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:34:00.215 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8780, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:35:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:35:00.285 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.9020, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:36:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:36:00.336 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8850, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:37:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:37:00.228 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.9080, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:38:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:38:00.311 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8903, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:39:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:39:00.223 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7493, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:40:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:40:00.234 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7330, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:41:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:41:00.249 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7347, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:42:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:42:00.242 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7601, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:43:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:43:00.215 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7610, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:44:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:44:00.262 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7490, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:45:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:45:00.294 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7266, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:46:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:46:00.221 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7490, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:47:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:47:00.214 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7224, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:48:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:48:00.228 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7212, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:49:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:49:00.200 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7039, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:50:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:50:00.215 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6485, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:51:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:51:00.210 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7289, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:52:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:52:00.220 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8590, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:53:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:53:00.222 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8368, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:54:00.031 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:54:00.384 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7217, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:57:16.567 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:57:21.814 ERROR c.t.c.b.schedule.AutoTradeScheduler - 포지션 심볼 조회 Binance API 에러: Binance API Error (GET /fapi/v3/positionRisk): 400 – {"code":-1021,"msg":"Timestamp for this request is outside of the recvWindow."} (상태코드: 400, 엔드포인트: /fapi/v3/positionRisk)
+2025-08-01 15:58:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:58:01.241 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7979, 목표: 40.4663, 손절: -0.0804
+2025-08-01 15:59:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 15:59:00.281 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8831, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:00:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:00:00.281 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.9152, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:01:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:01:00.218 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.0282, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:02:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:02:00.210 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1240, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:02:16.762 INFO  c.t.c.b.s.BinanceFutureTradeService - ✅ RSI 진입 조건 만족 [XRPUSDT] - RSI: {:.1f}, 저점상승: 29.080118694361914
+2025-08-01 16:02:16.943 ERROR c.t.c.b.schedule.AutoTradeScheduler - 🔴 Binance API 에러 [XRPUSDT] - Binance API Error (POST /fapi/v1/order): 400 – {"code":-2019,"msg":"Margin is insufficient."} (코드: 400, 엔드포인트: /fapi/v1/order)
+2025-08-01 16:02:17.219 INFO  c.t.c.b.s.BinanceFutureTradeService - ✅ RSI 진입 조건 만족 [BNBUSDT] - RSI: {:.1f}, 저점상승: 29.264475743348996
+2025-08-01 16:02:17.491 ERROR c.t.c.b.schedule.AutoTradeScheduler - 🔴 Binance API 에러 [BNBUSDT] - Binance API Error (POST /fapi/v1/order): 400 – {"code":-2019,"msg":"Margin is insufficient."} (코드: 400, 엔드포인트: /fapi/v1/order)
+2025-08-01 16:02:17.562 INFO  c.t.c.b.s.BinanceFutureTradeService - ✅ RSI 진입 조건 만족 [DOGEUSDT] - RSI: {:.1f}, 저점상승: 29.326923076922952
+2025-08-01 16:02:17.736 ERROR c.t.c.b.schedule.AutoTradeScheduler - 🔴 Binance API 에러 [DOGEUSDT] - Binance API Error (POST /fapi/v1/order): 400 – {"code":-1111,"msg":"Precision is over the maximum defined for this asset."} (코드: 400, 엔드포인트: /fapi/v1/order)
+2025-08-01 16:03:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:03:00.248 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.0880, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:04:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:04:00.208 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8949, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:05:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:05:00.278 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8770, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:06:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:06:00.216 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.0080, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:07:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:07:00.205 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.0291, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:08:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:08:00.204 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1240, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:09:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:09:00.211 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.2399, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:10:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:10:00.247 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.0630, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:11:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:11:00.207 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1110, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:12:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:12:00.207 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.0930, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:13:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:13:00.368 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1930, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:14:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:14:00.267 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1846, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:15:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:15:00.233 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.2493, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:15:00.768 INFO  c.t.c.b.s.BinanceFutureTradeService - ✅ RSI 진입 조건 만족 [XRPUSDT] - RSI: {:.1f}, 저점상승: 29.080118694361914
+2025-08-01 16:15:00.953 ERROR c.t.c.b.schedule.AutoTradeScheduler - 🔴 Binance API 에러 [XRPUSDT] - Binance API Error (POST /fapi/v1/order): 400 – {"code":-2019,"msg":"Margin is insufficient."} (코드: 400, 엔드포인트: /fapi/v1/order)
+2025-08-01 16:15:01.260 INFO  c.t.c.b.s.BinanceFutureTradeService - ✅ RSI 진입 조건 만족 [BNBUSDT] - RSI: {:.1f}, 저점상승: 29.264475743348996
+2025-08-01 16:15:01.433 ERROR c.t.c.b.schedule.AutoTradeScheduler - 🔴 Binance API 에러 [BNBUSDT] - Binance API Error (POST /fapi/v1/order): 400 – {"code":-2019,"msg":"Margin is insufficient."} (코드: 400, 엔드포인트: /fapi/v1/order)
+2025-08-01 16:16:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:16:00.272 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1758, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:17:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:17:00.198 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.2166, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:18:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:18:00.222 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1958, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:19:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:19:00.207 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.2070, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:20:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:20:00.235 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.2261, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:21:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:21:00.209 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1573, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:22:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:22:00.237 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.1715, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:23:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:23:00.204 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.0679, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:24:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:24:00.340 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.0076, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:25:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:25:00.202 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.9998, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:26:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:26:00.228 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.9878, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:27:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:27:00.208 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.9048, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:28:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:28:00.343 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8850, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:29:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:29:00.212 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8740, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:30:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:30:00.217 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8460, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:30:00.853 INFO  c.t.c.b.s.BinanceFutureTradeService - ✅ RSI 진입 조건 만족 [SUIUSDT] - RSI: {:.1f}, 저점상승: 25.838758137205858
+2025-08-01 16:30:01.042 ERROR c.t.c.b.schedule.AutoTradeScheduler - 🔴 Binance API 에러 [SUIUSDT] - Binance API Error (POST /fapi/v1/order): 400 – {"code":-2019,"msg":"Margin is insufficient."} (코드: 400, 엔드포인트: /fapi/v1/order)
+2025-08-01 16:31:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:31:00.205 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8460, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:32:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:32:00.211 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7414, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:33:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:33:00.211 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8826, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:34:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:34:00.225 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8262, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:35:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:35:00.217 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7082, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:36:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:36:00.224 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7352, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:37:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:37:00.208 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7597, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:38:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:38:00.215 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7008, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:39:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:39:00.210 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6911, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:40:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:40:00.223 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6383, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:41:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:41:00.220 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5950, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:42:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:42:00.204 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5810, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:43:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:43:00.211 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5384, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:44:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:44:00.218 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6849, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:45:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:45:00.217 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6801, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:46:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:46:00.217 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7592, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:47:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:47:00.215 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6550, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:48:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:48:00.220 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7155, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:49:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:49:00.226 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.9065, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:50:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:50:00.233 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.9722, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:51:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:51:00.211 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.9308, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:52:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:52:00.225 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.9150, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:53:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:53:00.225 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.9015, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:54:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:54:00.216 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.9640, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:55:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:55:00.227 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.9681, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:56:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:56:00.217 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.9862, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:57:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:57:00.216 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.0262, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:58:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:58:00.215 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.0410, 목표: 40.4663, 손절: -0.0804
+2025-08-01 16:59:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 16:59:00.206 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.0276, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:00:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:00:00.217 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.0030, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:01:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:01:00.212 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8960, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:02:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:02:00.225 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.9774, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:03:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:03:00.216 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8833, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:04:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:04:00.206 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8230, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:05:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:05:00.216 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8480, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:06:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:06:00.208 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5742, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:07:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:07:00.203 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5875, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:08:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:08:00.206 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7231, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:09:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:09:00.212 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8237, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:10:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:10:00.219 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7192, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:11:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:11:00.237 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6710, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:12:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:12:00.221 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6789, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:13:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:13:00.331 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6860, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:14:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:14:00.219 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6203, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:15:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:15:00.272 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5750, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:16:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:16:00.285 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5486, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:17:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:17:00.226 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5409, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:18:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:18:00.216 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5520, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:19:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:19:00.230 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6498, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:20:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:20:00.230 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6479, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:21:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:21:00.207 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5981, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:22:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:22:00.332 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6616, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:23:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:23:00.209 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5540, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:24:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:24:00.219 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6305, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:25:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:25:00.208 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6364, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:26:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:26:00.210 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6482, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:27:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:27:00.323 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6542, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:28:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:28:00.228 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6373, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:29:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:29:00.219 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6480, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:30:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:30:00.233 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6061, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:31:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:31:00.216 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5636, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:32:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:32:00.221 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5252, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:33:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:33:00.274 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5050, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:34:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:34:00.224 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5145, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:35:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:35:00.198 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5128, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:36:32.447 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:36:32.839 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.3401, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:37:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:37:00.245 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.2572, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:38:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:38:00.209 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.2973, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:39:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:39:00.211 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5325, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:40:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:40:00.210 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6227, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:41:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:41:00.217 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6191, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:42:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:42:00.212 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7960, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:43:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:43:00.212 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7776, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:44:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:44:00.228 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6610, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:45:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:45:00.211 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7167, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:46:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:46:00.357 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7731, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:47:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:47:00.279 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7179, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:48:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:48:00.236 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6708, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:49:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:49:00.212 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7549, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:50:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:50:00.214 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7640, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:51:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:51:00.211 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7157, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:52:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:52:00.208 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6761, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:53:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:53:00.200 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7015, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:54:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:54:00.216 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6730, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:55:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:55:00.215 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6674, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:56:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:56:00.215 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6390, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:57:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:57:00.225 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6013, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:58:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:58:00.203 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5700, 목표: 40.4663, 손절: -0.0804
+2025-08-01 17:59:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 17:59:00.200 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5491, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:00:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:00:00.229 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5113, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:01:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:01:00.208 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.4890, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:02:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:02:00.204 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8391, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:03:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:03:00.221 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8060, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:04:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:04:00.207 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8230, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:05:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:05:00.207 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8866, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:06:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:06:00.222 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6791, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:07:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:07:00.223 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7192, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:08:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:08:00.224 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8083, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:09:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:09:00.418 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6942, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:10:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:10:00.212 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6090, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:11:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:11:00.225 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5830, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:12:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:12:00.223 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5710, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:13:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:13:00.206 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.4700, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:14:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:14:00.224 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5447, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:15:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:15:00.206 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5571, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:15:00.576 INFO  c.t.c.b.s.BinanceFutureTradeService - ✅ RSI 진입 조건 만족 [BTCUSDT] - RSI: {:.1f}, 저점상승: 28.12208449953387
+2025-08-01 18:15:00.852 ERROR c.t.c.b.schedule.AutoTradeScheduler - 🔴 Binance API 에러 [BTCUSDT] - Binance API Error (POST /fapi/v1/order): 400 – {"code":-2019,"msg":"Margin is insufficient."} (코드: 400, 엔드포인트: /fapi/v1/order)
+2025-08-01 18:15:00.923 INFO  c.t.c.b.s.BinanceFutureTradeService - ✅ RSI 진입 조건 만족 [ETHUSDT] - RSI: {:.1f}, 저점상승: 28.272710198460132
+2025-08-01 18:15:01.173 ERROR c.t.c.b.schedule.AutoTradeScheduler - 🔴 Binance API 에러 [ETHUSDT] - Binance API Error (POST /fapi/v1/order): 400 – {"code":-2019,"msg":"Margin is insufficient."} (코드: 400, 엔드포인트: /fapi/v1/order)
+2025-08-01 18:16:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:16:00.202 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5974, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:17:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:17:00.204 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6464, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:18:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:18:00.208 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6988, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:19:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:19:00.206 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7418, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:20:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:20:00.220 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8742, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:21:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:21:00.207 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7984, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:22:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:22:00.215 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8705, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:23:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:23:00.210 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.9050, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:24:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:24:00.208 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8860, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:25:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:25:00.214 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8782, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:26:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:26:00.204 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8611, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:27:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:27:00.204 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7930, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:28:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:28:00.201 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7590, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:29:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:29:00.203 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8500, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:30:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:30:00.196 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8440, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:31:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:31:00.208 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8788, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:32:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:32:00.202 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.9346, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:33:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:33:00.214 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8909, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:34:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:34:00.200 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6720, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:35:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:35:00.213 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7217, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:36:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:36:00.200 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6718, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:37:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:37:00.208 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6500, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:38:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:38:00.203 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7215, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:39:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:39:00.201 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6895, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:40:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:40:00.215 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7940, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:41:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:41:00.211 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7474, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:42:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:42:00.215 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7398, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:43:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:43:00.220 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6983, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:44:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:44:00.215 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8771, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:45:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:45:00.212 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.9552, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:46:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:46:00.206 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8704, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:47:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:47:00.202 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7891, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:48:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:48:00.281 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8500, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:49:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:49:00.220 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8862, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:50:10.918 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:50:11.127 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.8866, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:51:00.008 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:51:00.368 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.7724, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:52:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:52:00.210 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6910, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:53:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:53:00.207 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6460, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:54:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:54:00.201 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6004, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:54:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:55:00.197 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6110, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:55:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:56:00.211 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6632, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:57:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:57:00.204 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6436, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:58:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:58:00.198 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6410, 목표: 40.4663, 손절: -0.0804
+2025-08-01 18:58:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 18:59:00.202 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.4665, 목표: 40.4663, 손절: -0.0804
+2025-08-01 19:00:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 19:00:00.204 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.4790, 목표: 40.4663, 손절: -0.0804
+2025-08-01 19:01:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 19:01:00.201 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.4370, 목표: 40.4663, 손절: -0.0804
+2025-08-01 19:02:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 19:02:00.214 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6039, 목표: 40.4663, 손절: -0.0804
+2025-08-01 19:03:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 19:03:00.193 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5805, 목표: 40.4663, 손절: -0.0804
+2025-08-01 19:04:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 19:04:00.213 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6551, 목표: 40.4663, 손절: -0.0804
+2025-08-01 19:05:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 19:05:00.273 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.6457, 목표: 40.4663, 손절: -0.0804
+2025-08-01 19:05:56.046 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 19:05:56.254 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.4806, 목표: 40.4663, 손절: -0.0804
+2025-08-01 19:07:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 19:07:00.203 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5759, 목표: 40.4663, 손절: -0.0804
+2025-08-01 19:08:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 19:08:00.212 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5870, 목표: 40.4663, 손절: -0.0804
+2025-08-01 19:09:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-01 19:09:00.204 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 39.5255, 목표: 40.4663, 손절: -0.0804

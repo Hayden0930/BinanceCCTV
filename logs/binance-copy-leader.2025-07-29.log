@@ -1,0 +1,831 @@
+2025-07-29 18:57:41.319 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-07-29 18:57:41.336 WARN  o.s.b.t.j.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer - 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/Users/thexigner/.gradle/caches/modules-2/files-2.1/org.json/json/20230227/7a0d4aca76513d8ce81f9b044ce8126b84809ad8/json-20230227.jar!/org/json/JSONObject.class
+	jar:file:/Users/thexigner/.gradle/caches/modules-2/files-2.1/com.vaadin.external.google/android-json/0.0.20131108.vaadin1/fa26d351fe62a6a17f5cda1287c1c6110dec413f/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+2025-07-29 18:57:41.346 INFO  c.t.c.b.BinanceCopyLeaderApplicationTests - Starting BinanceCopyLeaderApplicationTests using Java 21.0.8 with PID 85138 (started by thexigner in /Users/thexigner/dev/BinanceCCTV)
+2025-07-29 18:57:41.347 INFO  c.t.c.b.BinanceCopyLeaderApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-07-29 18:57:42.408 INFO  c.t.c.b.helper.BinanceApiHelper - Binance 시간 offset: 66ms
+2025-07-29 18:57:42.962 INFO  c.t.c.b.BinanceCopyLeaderApplicationTests - Started BinanceCopyLeaderApplicationTests in 1.995 seconds (process running for 3.007)
+2025-07-29 18:58:52.132 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-07-29 18:58:52.171 INFO  c.t.c.b.BinanceCopyLeaderApplication - Starting BinanceCopyLeaderApplication using Java 21.0.8 with PID 85239 (/Users/thexigner/dev/BinanceCCTV/build/classes/java/main started by thexigner in /Users/thexigner/dev/BinanceCCTV)
+2025-07-29 18:58:52.171 INFO  c.t.c.b.BinanceCopyLeaderApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-29 18:58:52.772 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-07-29 18:58:52.774 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-07-29 18:58:52.774 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-07-29 18:58:52.810 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-07-29 18:58:53.291 INFO  c.t.c.b.helper.BinanceApiHelper - Binance 시간 offset: 68ms
+2025-07-29 18:58:53.791 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-07-29 18:58:53.807 INFO  c.t.c.b.BinanceCopyLeaderApplication - Started BinanceCopyLeaderApplication in 2.094 seconds (process running for 2.362)
+2025-07-29 18:59:00.267 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1582, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:00:00.322 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1594, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:00:00.671 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BTCUSDT]: [XRPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 19:00:00.755 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [ETHUSDT]: [XRPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 19:00:00.880 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [XRPUSDT]: [XRPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 19:00:00.983 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SOLUSDT]: [XRPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 19:00:01.062 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SUIUSDT]: [XRPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 19:00:01.117 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [TRUMPUSDT]: [XRPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 19:00:01.176 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BNBUSDT]: [XRPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 19:00:01.221 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [DOGEUSDT]: [XRPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 19:00:01.270 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [HYPEUSDT]: [XRPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 19:01:00.301 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1612, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:02:00.298 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1564, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:03:01.461 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-07-29 19:03:01.477 WARN  o.s.b.t.j.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer - 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/Users/thexigner/.gradle/caches/modules-2/files-2.1/org.json/json/20230227/7a0d4aca76513d8ce81f9b044ce8126b84809ad8/json-20230227.jar!/org/json/JSONObject.class
+	jar:file:/Users/thexigner/.gradle/caches/modules-2/files-2.1/com.vaadin.external.google/android-json/0.0.20131108.vaadin1/fa26d351fe62a6a17f5cda1287c1c6110dec413f/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+2025-07-29 19:03:01.487 INFO  c.t.c.b.BinanceCopyLeaderApplicationTests - Starting BinanceCopyLeaderApplicationTests using Java 21.0.8 with PID 85501 (started by thexigner in /Users/thexigner/dev/BinanceCCTV)
+2025-07-29 19:03:01.488 INFO  c.t.c.b.BinanceCopyLeaderApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-07-29 19:03:02.539 INFO  c.t.c.b.helper.BinanceApiHelper - Binance 시간 offset: 70ms
+2025-07-29 19:03:03.128 INFO  c.t.c.b.BinanceCopyLeaderApplicationTests - Started BinanceCopyLeaderApplicationTests in 2.018 seconds (process running for 3.024)
+2025-07-29 19:03:03.132 INFO  c.t.c.b.BinanceCopyLeaderApplication - 🚀 Binance Copy Leader 시작
+2025-07-29 19:03:03.132 INFO  c.t.c.b.BinanceCopyLeaderApplication - 📊 설정 정보:
+2025-07-29 19:03:03.133 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 목표 수익률: 1.50%
+2025-07-29 19:03:03.133 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 손절률: 2.50%
+2025-07-29 19:03:03.133 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 급락 추세 감지: 활성화
+2025-07-29 19:03:03.134 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 레버리지: 10배
+2025-07-29 19:03:03.134 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 수수료율: 0.100%
+2025-07-29 19:05:22.107 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-07-29 19:05:22.124 WARN  o.s.b.t.j.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer - 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/Users/thexigner/.gradle/caches/modules-2/files-2.1/org.json/json/20230227/7a0d4aca76513d8ce81f9b044ce8126b84809ad8/json-20230227.jar!/org/json/JSONObject.class
+	jar:file:/Users/thexigner/.gradle/caches/modules-2/files-2.1/com.vaadin.external.google/android-json/0.0.20131108.vaadin1/fa26d351fe62a6a17f5cda1287c1c6110dec413f/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+2025-07-29 19:05:22.136 INFO  c.t.c.b.BinanceCopyLeaderApplicationTests - Starting BinanceCopyLeaderApplicationTests using Java 21.0.8 with PID 85632 (started by thexigner in /Users/thexigner/dev/BinanceCCTV)
+2025-07-29 19:05:22.137 INFO  c.t.c.b.BinanceCopyLeaderApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-07-29 19:05:23.191 INFO  c.t.c.b.helper.BinanceApiHelper - Binance 시간 offset: 69ms
+2025-07-29 19:05:23.755 INFO  c.t.c.b.BinanceCopyLeaderApplicationTests - Started BinanceCopyLeaderApplicationTests in 1.995 seconds (process running for 2.973)
+2025-07-29 19:05:23.758 INFO  c.t.c.b.BinanceCopyLeaderApplication - 🚀 Binance Copy Leader 시작
+2025-07-29 19:05:23.758 INFO  c.t.c.b.BinanceCopyLeaderApplication - 📊 설정 정보:
+2025-07-29 19:05:23.759 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 목표 수익률: 1.50%
+2025-07-29 19:05:23.759 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 손절률: 2.50%
+2025-07-29 19:05:23.759 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 급락 추세 감지: 활성화
+2025-07-29 19:05:23.760 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 레버리지: 10배
+2025-07-29 19:05:23.760 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 수수료율: 0.100%
+2025-07-29 19:05:58.933 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-07-29 19:05:58.971 INFO  c.t.c.b.BinanceCopyLeaderApplication - Starting BinanceCopyLeaderApplication using Java 21.0.8 with PID 85718 (/Users/thexigner/dev/BinanceCCTV/build/classes/java/main started by thexigner in /Users/thexigner/dev/BinanceCCTV)
+2025-07-29 19:05:58.972 INFO  c.t.c.b.BinanceCopyLeaderApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-29 19:05:59.568 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-07-29 19:05:59.569 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-07-29 19:05:59.570 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-07-29 19:05:59.604 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-07-29 19:05:59.997 INFO  c.t.c.b.helper.BinanceApiHelper - Binance 시간 offset: 70ms
+2025-07-29 19:06:00.346 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-07-29 19:06:00.363 INFO  c.t.c.b.BinanceCopyLeaderApplication - Started BinanceCopyLeaderApplication in 1.863 seconds (process running for 2.136)
+2025-07-29 19:06:00.366 INFO  c.t.c.b.BinanceCopyLeaderApplication - 🚀 Binance Copy Leader 시작
+2025-07-29 19:06:00.366 INFO  c.t.c.b.BinanceCopyLeaderApplication - 📊 설정 정보:
+2025-07-29 19:06:00.366 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 목표 수익률: 1.50%
+2025-07-29 19:06:00.366 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 손절률: 2.50%
+2025-07-29 19:06:00.366 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 급락 추세 감지: 활성화
+2025-07-29 19:06:00.366 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 레버리지: 10배
+2025-07-29 19:06:00.367 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 수수료율: 0.100%
+2025-07-29 19:07:00.008 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:07:00.336 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1491, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:08:00.008 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:08:00.307 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1495, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:09:00.012 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:09:00.323 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1518, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:10:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:10:00.570 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1470, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:11:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:11:00.314 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1439, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:12:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:12:00.308 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1458, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:13:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:13:00.314 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1478, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:14:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:14:00.306 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1449, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:15:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:15:00.405 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1410, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:15:00.798 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BTCUSDT]: [XRPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 19:15:00.892 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [ETHUSDT]: [XRPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 19:15:02.310 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [XRPUSDT]: [XRPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 19:15:02.354 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SOLUSDT]: [XRPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 19:15:02.404 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SUIUSDT]: [XRPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 19:15:02.449 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [TRUMPUSDT]: [XRPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 19:15:02.496 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BNBUSDT]: [XRPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 19:15:02.540 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [DOGEUSDT]: [XRPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 19:15:02.585 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [HYPEUSDT]: [XRPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 19:16:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:16:00.301 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1421, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:17:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:17:00.307 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1457, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:18:00.007 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:18:00.292 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1459, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:19:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:19:00.300 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1478, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:20:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:20:00.330 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1439, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:21:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:21:00.299 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1413, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:22:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:22:00.300 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1415, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:23:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:23:00.431 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1345, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:24:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:24:00.299 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [XRPUSDT] - 진입: 3.1527, 현재: 3.1360, 목표: 3.2063, 손절: 3.0676
+2025-07-29 19:25:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:26:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:27:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:28:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:29:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:30:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:30:00.572 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [BTCUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=118634.8, 급락추세=118649.93333333333
+2025-07-29 19:30:00.572 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [BTCUSDT]: RSI 진입 조건 스킵
+2025-07-29 19:30:00.684 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [ETHUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=3852.18, 급락추세=3858.75
+2025-07-29 19:30:00.685 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [ETHUSDT]: RSI 진입 조건 스킵
+2025-07-29 19:30:00.796 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [XRPUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=3.1409, 급락추세=3.147266666666667
+2025-07-29 19:30:00.797 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [XRPUSDT]: RSI 진입 조건 스킵
+2025-07-29 19:30:01.664 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [SOLUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=183.58, 급락추세=183.82666666666668
+2025-07-29 19:30:01.664 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [SOLUSDT]: RSI 진입 조건 스킵
+2025-07-29 19:30:01.770 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [SUIUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=3.9336, 급락추세=3.934066666666667
+2025-07-29 19:30:01.770 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [SUIUSDT]: RSI 진입 조건 스킵
+2025-07-29 19:30:01.876 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [TRUMPUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=9.621, 급락추세=9.647
+2025-07-29 19:30:01.876 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [TRUMPUSDT]: RSI 진입 조건 스킵
+2025-07-29 19:30:01.986 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [BNBUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=831.32, 급락추세=831.1333333333333
+2025-07-29 19:30:02.170 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [DOGEUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=0.22746, 급락추세=0.2279
+2025-07-29 19:30:02.171 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [DOGEUSDT]: RSI 진입 조건 스킵
+2025-07-29 19:30:02.279 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [HYPEUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=44.288, 급락추세=44.585333333333324
+2025-07-29 19:30:02.280 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [HYPEUSDT]: RSI 진입 조건 스킵
+2025-07-29 19:31:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:32:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:33:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:34:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:35:00.006 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:36:00.027 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:37:00.010 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:38:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:39:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:40:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:41:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:42:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:43:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:44:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:45:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:45:00.600 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [BTCUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=118459.1, 급락추세=118552.96666666667
+2025-07-29 19:45:00.601 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [BTCUSDT]: RSI 진입 조건 스킵
+2025-07-29 19:45:00.756 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [ETHUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=3845.37, 급락추세=3849.943333333333
+2025-07-29 19:45:00.757 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [ETHUSDT]: RSI 진입 조건 스킵
+2025-07-29 19:45:00.903 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [XRPUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=3.1293, 급락추세=3.1374
+2025-07-29 19:45:00.903 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [XRPUSDT]: RSI 진입 조건 스킵
+2025-07-29 19:45:01.271 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [SOLUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=183.2, 급락추세=183.39000000000001
+2025-07-29 19:45:01.271 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [SOLUSDT]: RSI 진입 조건 스킵
+2025-07-29 19:45:01.381 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [SUIUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=3.9085, 급락추세=3.9214333333333333
+2025-07-29 19:45:01.381 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [SUIUSDT]: RSI 진입 조건 스킵
+2025-07-29 19:45:01.487 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [TRUMPUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=9.579, 급락추세=9.610999999999999
+2025-07-29 19:45:01.488 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [TRUMPUSDT]: RSI 진입 조건 스킵
+2025-07-29 19:45:01.596 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [BNBUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=824.9, 급락추세=828.3166666666666
+2025-07-29 19:45:01.596 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [BNBUSDT]: RSI 진입 조건 스킵
+2025-07-29 19:45:01.997 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [DOGEUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=0.22669, 급락추세=0.2271466666666667
+2025-07-29 19:45:01.998 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [DOGEUSDT]: RSI 진입 조건 스킵
+2025-07-29 19:45:02.106 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [HYPEUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=44.219, 급락추세=44.336999999999996
+2025-07-29 19:45:02.106 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [HYPEUSDT]: RSI 진입 조건 스킵
+2025-07-29 19:46:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:47:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:48:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:49:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:50:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:50:59.992 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:52:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:53:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:54:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:55:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:56:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:56:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:58:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 19:59:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:00:00.122 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [BTCUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=118261.0, 급락추세=118451.63333333335
+2025-07-29 20:00:00.122 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [BTCUSDT]: RSI 진입 조건 스킵
+2025-07-29 20:00:00.230 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [ETHUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=3828.08, 급락추세=3842.22
+2025-07-29 20:00:00.231 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [ETHUSDT]: RSI 진입 조건 스킵
+2025-07-29 20:00:00.339 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [XRPUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=3.1161, 급락추세=3.1291666666666664
+2025-07-29 20:00:00.339 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [XRPUSDT]: RSI 진입 조건 스킵
+2025-07-29 20:00:00.850 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [SOLUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=182.29, 급락추세=183.03333333333333
+2025-07-29 20:00:00.850 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [SOLUSDT]: RSI 진입 조건 스킵
+2025-07-29 20:00:01.105 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [SUIUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=3.8799, 급락추세=3.9075666666666664
+2025-07-29 20:00:01.105 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [SUIUSDT]: RSI 진입 조건 스킵
+2025-07-29 20:00:01.280 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [TRUMPUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=9.551, 급락추세=9.585
+2025-07-29 20:00:01.281 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [TRUMPUSDT]: RSI 진입 조건 스킵
+2025-07-29 20:00:01.391 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [BNBUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=822.61, 급락추세=826.29
+2025-07-29 20:00:01.392 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [BNBUSDT]: RSI 진입 조건 스킵
+2025-07-29 20:00:01.502 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [DOGEUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=0.22565, 급락추세=0.22601666666666667
+2025-07-29 20:00:01.502 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [DOGEUSDT]: RSI 진입 조건 스킵
+2025-07-29 20:00:01.612 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [HYPEUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=44.034, 급락추세=44.179
+2025-07-29 20:00:01.612 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [HYPEUSDT]: RSI 진입 조건 스킵
+2025-07-29 20:00:01.612 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:01:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:02:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:03:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:04:00.008 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:05:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:06:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:07:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:07:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:09:00.007 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:10:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:11:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:12:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:13:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:14:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:15:00.150 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [BTCUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=118375.0, 급락추세=118369.43333333333
+2025-07-29 20:15:00.336 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [ETHUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=3828.97, 급락추세=3834.6499999999996
+2025-07-29 20:15:00.336 WARN  c.t.c.b.s.BinanceFutureTradeService - 급락 추세 감지 [ETHUSDT]: RSI 진입 조건 스킵
+2025-07-29 20:15:00.449 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [XRPUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=3.1268, 급락추세=3.1245999999999996
+2025-07-29 20:15:00.627 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [SOLUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=182.94, 급락추세=182.82000000000002
+2025-07-29 20:15:00.809 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [SUIUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=3.9059, 급락추세=3.8985
+2025-07-29 20:15:01.059 INFO  c.t.c.b.s.BinanceFutureTradeService - 15분 급락 추세 분석 [TRUMPUSDT]: 현재가={:.4f}, 단기MA(3)={:.4f}, 장기MA(10)={:.4f}, 최근하락=9.587, 급락추세=9.572999999999999
+2025-07-29 20:15:01.295 INFO  c.t.c.b.s.BinanceFutureTradeService - ✅ RSI 진입 조건 만족 [TRUMPUSDT] - RSI: {:.1f}, 저점상승: 19.81707317073159
+2025-07-29 20:15:02.537 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BNBUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:15:02.582 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [DOGEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:15:02.627 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [HYPEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:15:02.628 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:15:02.768 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5870, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:16:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:16:00.214 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5840, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:17:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:17:00.164 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5734, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:18:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:18:00.184 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5878, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:19:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:19:00.160 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6068, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:20:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:20:00.162 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6070, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:21:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:21:00.161 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6120, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:22:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:22:00.168 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6027, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:23:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:23:00.164 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6160, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:24:00.008 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:24:00.164 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6160, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:25:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:25:00.164 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6124, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:26:00.006 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:26:00.185 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6125, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:27:00.006 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:27:00.166 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6122, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:28:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:28:00.156 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6158, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:29:00.054 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:29:00.244 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6055, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:30:00.007 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:30:00.220 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6060, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:30:00.671 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BTCUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:30:00.737 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [ETHUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:30:00.792 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [XRPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:30:00.843 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SOLUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:30:00.890 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SUIUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:30:00.939 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [TRUMPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:30:00.988 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BNBUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:30:01.038 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [DOGEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:30:01.083 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [HYPEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:31:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:31:00.169 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6166, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:32:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:32:00.162 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6173, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:33:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:33:00.168 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6091, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:34:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:34:00.163 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5847, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:35:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:35:00.160 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5830, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:36:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:36:00.159 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5831, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:37:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:37:00.184 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5834, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:38:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:38:00.161 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5760, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:39:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:39:00.174 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5790, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:40:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:40:00.172 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5870, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:41:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:41:00.178 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5685, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:42:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:42:00.161 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5724, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:43:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:43:00.169 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5830, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:44:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:44:00.166 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5827, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:45:00.078 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BTCUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:45:00.120 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [ETHUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:45:00.166 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [XRPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:45:00.213 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SOLUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:45:00.259 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SUIUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:45:00.307 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [TRUMPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:45:00.353 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BNBUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:45:00.396 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [DOGEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:45:00.442 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [HYPEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 20:45:00.443 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:45:00.578 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5857, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:46:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:46:00.164 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5819, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:47:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:47:00.175 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5864, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:48:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:48:00.159 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5910, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:49:00.006 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:49:00.207 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5933, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:50:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:50:00.167 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5920, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:51:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:51:00.178 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5829, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:52:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:52:00.157 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5815, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:53:00.008 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:53:00.177 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5890, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:54:00.008 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:54:00.169 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5900, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:55:00.008 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:55:00.173 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5910, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:56:00.007 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:56:00.178 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5870, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:57:00.043 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:57:00.206 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5932, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:58:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:58:00.236 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5923, 목표: 9.7500, 손절: 9.3282
+2025-07-29 20:59:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 20:59:00.172 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5999, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:00:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:00:00.168 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5942, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:00:00.757 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BTCUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:00:00.855 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [ETHUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:00:01.672 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [XRPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:00:01.827 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SOLUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:00:02.005 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SUIUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:00:02.292 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [TRUMPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:00:02.360 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BNBUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:00:02.459 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [DOGEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:00:02.800 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [HYPEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:01:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:01:00.171 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5920, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:02:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:02:00.164 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5910, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:03:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:03:00.165 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6043, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:04:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:04:00.156 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6190, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:05:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:05:00.243 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6050, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:06:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:06:00.160 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6117, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:07:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:07:00.170 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6120, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:08:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:08:00.148 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6042, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:09:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:09:00.182 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5870, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:10:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:10:00.231 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5931, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:10:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:11:00.167 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5880, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:12:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:12:00.161 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5910, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:13:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:13:00.167 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5937, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:14:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:14:00.160 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5960, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:15:00.071 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BTCUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:15:00.120 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [ETHUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:15:00.162 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [XRPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:15:00.206 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SOLUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:15:00.249 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SUIUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:15:00.296 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [TRUMPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:15:00.339 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BNBUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:15:00.382 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [DOGEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:15:00.428 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [HYPEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:15:00.429 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:15:00.567 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5960, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:16:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:16:00.167 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6086, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:17:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:17:00.165 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6277, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:18:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:18:00.166 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6220, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:19:00.029 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:19:00.204 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6163, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:20:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:20:00.168 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6338, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:21:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:21:00.167 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6341, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:22:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:22:00.172 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6353, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:23:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:23:00.172 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6430, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:24:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:24:00.182 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6404, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:25:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:25:00.183 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6400, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:26:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:26:00.174 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6360, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:27:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:27:00.175 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6480, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:28:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:28:00.165 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6545, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:29:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:29:00.174 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6580, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:29:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:30:00.206 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6563, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:30:00.810 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BTCUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:30:00.856 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [ETHUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:30:00.905 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [XRPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:30:00.949 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SOLUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:30:00.995 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SUIUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:30:01.043 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [TRUMPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:30:01.089 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BNBUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:30:01.133 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [DOGEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:30:01.176 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [HYPEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:31:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:31:00.191 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6490, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:32:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:32:00.162 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6455, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:33:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:33:00.193 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6280, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:34:00.027 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:34:00.178 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6451, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:35:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:35:00.182 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6563, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:36:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:36:00.268 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6620, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:37:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:37:00.177 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6654, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:38:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:38:00.177 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6828, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:39:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:39:00.183 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6780, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:40:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:40:00.174 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6850, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:41:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:41:00.186 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6835, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:42:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:42:00.165 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6640, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:43:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:43:00.170 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6659, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:44:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:44:00.166 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6733, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:45:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:45:00.171 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6820, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:45:00.578 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BTCUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:45:00.669 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [ETHUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:45:00.794 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [XRPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:45:00.849 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SOLUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:45:00.940 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SUIUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:45:01.021 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [TRUMPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:45:01.324 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BNBUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:45:01.367 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [DOGEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:45:01.411 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [HYPEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 21:46:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:46:00.159 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6828, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:47:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:47:00.168 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6750, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:48:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:48:00.255 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6719, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:49:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:49:00.175 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6620, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:50:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:50:00.214 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6618, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:51:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:51:00.171 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6550, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:52:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:52:00.200 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6490, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:53:00.007 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:53:00.164 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6537, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:54:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:54:00.173 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6480, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:55:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:55:00.167 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6547, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:56:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:56:00.160 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6484, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:57:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:57:00.180 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6500, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:58:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:58:00.167 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6460, 목표: 9.7500, 손절: 9.3282
+2025-07-29 21:59:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 21:59:00.179 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6551, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:00:00.073 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BTCUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:00:00.118 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [ETHUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:00:00.165 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [XRPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:00:00.212 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SOLUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:00:00.255 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SUIUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:00:00.299 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [TRUMPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:00:00.344 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BNBUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:00:00.387 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [DOGEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:00:00.441 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [HYPEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:00:00.441 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:00:00.579 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6436, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:01:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:01:00.180 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6410, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:02:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:02:00.177 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6470, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:03:00.008 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:03:00.172 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6610, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:04:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:04:00.164 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6619, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:05:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:05:00.192 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6565, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:06:00.008 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:06:00.172 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6470, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:07:00.006 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:07:00.178 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6213, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:08:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:08:00.160 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6225, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:09:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:09:00.169 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6252, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:10:00.008 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:10:00.175 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6318, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:11:00.057 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:11:00.215 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6210, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:12:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:12:00.158 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6364, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:13:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:13:00.165 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6290, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:14:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:14:00.160 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6338, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:15:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:15:00.175 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6328, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:15:00.598 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BTCUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:15:00.645 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [ETHUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:15:00.705 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [XRPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:15:00.789 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SOLUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:15:00.864 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SUIUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:15:00.929 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [TRUMPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:15:01.016 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BNBUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:15:01.084 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [DOGEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:15:01.132 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [HYPEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:16:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:16:00.166 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6355, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:17:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:17:00.167 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6401, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:18:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:18:00.158 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6318, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:19:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:19:00.170 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6360, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:20:00.008 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:20:00.165 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6334, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:21:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:21:00.177 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6437, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:22:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:22:00.235 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6613, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:23:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:23:00.229 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6624, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:24:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:24:00.155 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6634, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:25:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:25:00.177 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6580, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:26:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:26:00.161 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6730, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:27:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:27:00.174 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6843, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:28:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:28:00.177 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6736, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:29:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:29:00.160 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6739, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:30:00.072 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BTCUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:30:00.119 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [ETHUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:30:00.163 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [XRPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:30:00.207 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SOLUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:30:00.251 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SUIUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:30:00.295 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [TRUMPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:30:00.340 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BNBUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:30:00.384 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [DOGEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:30:00.429 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [HYPEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:30:00.429 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:30:00.561 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6713, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:31:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:31:00.161 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6737, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:32:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:32:00.152 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6650, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:33:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:33:00.165 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6529, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:34:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:34:00.228 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6750, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:35:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:35:00.180 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6711, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:36:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:36:00.225 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6639, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:37:00.023 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:37:00.192 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6800, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:38:00.020 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:38:00.183 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6603, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:39:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:39:00.170 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6646, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:40:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:40:00.201 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6520, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:41:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:41:00.164 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6530, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:42:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:42:00.246 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6440, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:43:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:43:00.166 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6200, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:44:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:44:00.157 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6112, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:45:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:45:00.174 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6226, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:45:00.578 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BTCUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:45:00.620 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [ETHUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:45:00.672 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [XRPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:45:00.717 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SOLUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:45:00.794 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SUIUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:45:00.882 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [TRUMPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:45:00.931 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BNBUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:45:01.183 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [DOGEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:45:01.227 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [HYPEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 22:46:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:46:00.165 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6181, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:47:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:47:00.165 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6320, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:48:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:48:00.171 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6263, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:49:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:49:00.159 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6390, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:50:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:50:00.164 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.6070, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:51:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:51:00.170 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5919, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:52:00.007 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:52:00.167 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5934, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:53:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:53:00.154 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5865, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:54:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:54:00.163 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5842, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:55:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:55:00.171 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5783, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:56:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:56:00.165 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5631, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:57:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:57:00.164 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5630, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:58:00.028 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:58:00.220 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5590, 목표: 9.7500, 손절: 9.3282
+2025-07-29 22:59:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 22:59:00.172 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5579, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:00:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:00:00.258 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5621, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:00:02.321 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BTCUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:00:02.515 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [ETHUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:00:03.359 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [XRPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:00:03.412 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SOLUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:00:03.462 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SUIUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:00:03.517 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [TRUMPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:00:03.583 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BNBUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:00:03.685 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [DOGEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:00:03.732 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [HYPEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:01:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:01:00.182 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5310, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:02:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:02:00.154 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5270, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:03:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:03:00.178 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5162, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:04:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:04:00.165 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5029, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:05:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:05:00.174 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4810, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:06:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:06:00.280 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4422, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:07:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:07:00.209 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4389, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:08:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:08:00.157 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4345, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:09:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:09:00.161 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4317, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:10:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:10:00.290 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4380, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:11:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:11:00.171 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4420, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:12:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:12:00.167 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4552, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:13:00.014 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:13:00.326 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4570, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:14:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:14:00.263 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4680, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:15:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:15:00.239 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4630, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:15:00.621 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BTCUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:15:00.663 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [ETHUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:15:00.705 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [XRPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:15:00.747 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SOLUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:15:00.790 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SUIUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:15:00.836 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [TRUMPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:15:00.882 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BNBUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:15:00.923 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [DOGEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:15:00.965 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [HYPEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:16:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:16:00.212 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4728, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:17:00.008 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:17:00.174 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4942, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:18:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:18:00.156 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4896, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:19:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:19:00.163 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4770, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:20:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:20:00.184 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4728, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:21:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:21:00.164 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4770, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:22:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:22:00.166 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4830, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:23:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:23:00.160 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4920, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:24:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:24:00.233 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4939, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:25:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:25:00.167 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5190, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:26:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:26:00.204 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5209, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:27:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:27:00.163 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5090, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:28:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:28:00.175 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5130, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:29:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:29:00.160 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5198, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:30:00.094 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BTCUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:30:00.137 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [ETHUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:30:00.182 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [XRPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:30:00.224 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SOLUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:30:00.269 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SUIUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:30:00.310 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [TRUMPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:30:00.353 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BNBUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:30:00.401 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [DOGEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:30:00.446 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [HYPEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:30:00.446 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:30:00.586 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5230, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:31:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:31:00.163 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5225, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:32:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:32:00.247 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5220, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:33:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:33:00.166 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5160, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:34:00.007 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:34:00.176 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5003, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:35:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:35:00.170 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4992, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:36:00.005 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:36:00.181 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5150, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:37:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:37:00.290 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5090, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:38:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:38:00.173 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4950, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:39:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:39:00.201 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4740, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:40:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:40:00.176 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4722, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:41:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:41:00.226 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4920, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:42:00.008 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:42:00.167 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4880, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:43:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:43:00.160 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4897, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:44:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:44:00.179 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4920, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:45:00.084 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BTCUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:45:00.128 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [ETHUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:45:00.173 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [XRPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:45:00.218 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SOLUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:45:00.261 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [SUIUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:45:00.305 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [TRUMPUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:45:00.355 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [BNBUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:45:00.398 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [DOGEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:45:00.442 WARN  c.t.c.b.s.AutoTradeStrategyService - 이미 포지션 보유 중 [HYPEUSDT]: [TRUMPUSDT] - 단일 포지션 전략으로 진입 스킵
+2025-07-29 23:45:00.442 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:45:00.571 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4938, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:46:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:46:00.162 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.5061, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:47:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:47:00.169 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4842, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:48:00.029 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:48:00.195 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4750, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:49:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:49:00.179 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4633, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:50:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:50:00.212 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4470, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:51:00.006 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:51:00.168 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4340, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:52:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:52:00.169 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4225, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:53:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:53:00.159 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.3913, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:54:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:54:00.173 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.3720, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:55:00.009 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:55:00.171 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.3794, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:56:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:56:00.171 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.3994, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:57:00.007 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:57:00.167 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4277, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:58:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:58:00.163 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4219, 목표: 9.7500, 손절: 9.3282
+2025-07-29 23:59:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 활성화
+2025-07-29 23:59:00.169 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [TRUMPUSDT] - 진입: 9.5870, 현재: 9.4200, 목표: 9.7500, 손절: 9.3282

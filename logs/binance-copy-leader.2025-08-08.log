@@ -1,0 +1,111 @@
+2025-08-08 09:03:37.991 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-08-08 09:03:38.026 INFO  c.t.c.b.BinanceCopyLeaderApplication - Starting BinanceCopyLeaderApplication using Java 21.0.8 with PID 1543 (/Users/thexigner/dev/BinanceCCTV/build/classes/java/main started by thexigner in /Users/thexigner/dev/BinanceCCTV)
+2025-08-08 09:03:38.027 INFO  c.t.c.b.BinanceCopyLeaderApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-08 09:03:38.626 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-08-08 09:03:38.628 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-08 09:03:38.628 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-08-08 09:03:38.667 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-08 09:03:38.965 ERROR c.t.c.b.cache.ExchangeInfoCache - ExchangeInfo 캐시 초기화 실패
+com.trade.copy.binance.exception.NetworkTimeoutException: 서버 시간 조회 타임아웃
+	at com.trade.copy.binance.helper.BinanceApiHelper.getServerTime(BinanceApiHelper.java:55)
+	at com.trade.copy.binance.helper.BinanceApiHelper.getAdjustedTimestamp(BinanceApiHelper.java:63)
+	at com.trade.copy.binance.helper.BinanceApiHelper.sendGetRequest(BinanceApiHelper.java:80)
+	at com.trade.copy.binance.cache.ExchangeInfoCache.init(ExchangeInfoCache.java:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:457)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeInitMethods(InitDestroyAnnotationBeanPostProcessor.java:401)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeInitialization(InitDestroyAnnotationBeanPostProcessor.java:219)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.applyBeanPostProcessorsBeforeInitialization(AbstractAutowireCapableBeanFactory.java:429)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1818)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:607)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1222)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1188)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1123)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:987)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1362)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1351)
+	at com.trade.copy.binance.BinanceCopyLeaderApplication.main(BinanceCopyLeaderApplication.java:25)
+Caused by: java.lang.InterruptedException: null
+	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:386)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2073)
+	at java.net.http/jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:934)
+	at java.net.http/jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133)
+	at com.trade.copy.binance.helper.BinanceApiHelper.getServerTime(BinanceApiHelper.java:45)
+	... 28 common frames omitted
+2025-08-08 09:03:38.970 WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'exchangeInfoCache': Invocation of init method failed
+2025-08-08 09:04:08.419 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-08-08 09:04:08.456 INFO  c.t.c.b.BinanceCopyLeaderApplication - Starting BinanceCopyLeaderApplication using Java 21.0.8 with PID 1974 (/Users/thexigner/dev/BinanceCCTV/build/classes/java/main started by thexigner in /Users/thexigner/dev/BinanceCCTV)
+2025-08-08 09:04:08.457 INFO  c.t.c.b.BinanceCopyLeaderApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-08 09:04:09.014 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-08-08 09:04:09.015 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-08 09:04:09.016 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-08-08 09:04:09.044 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-08 09:04:09.427 INFO  c.t.c.b.helper.BinanceApiHelper - Binance 시간 offset: 172ms
+2025-08-08 09:04:09.738 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-08-08 09:04:09.752 INFO  c.t.c.b.BinanceCopyLeaderApplication - Started BinanceCopyLeaderApplication in 1.715 seconds (process running for 1.948)
+2025-08-08 09:04:09.754 INFO  c.t.c.b.BinanceCopyLeaderApplication - 🚀 Binance Copy Leader 시작
+2025-08-08 09:04:09.754 INFO  c.t.c.b.BinanceCopyLeaderApplication - 📊 설정 정보:
+2025-08-08 09:04:09.754 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 목표 수익률: 0.40%
+2025-08-08 09:04:09.754 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 손절률: 100.00%
+2025-08-08 09:04:09.754 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 급락 추세 감지: 비활성화
+2025-08-08 09:04:09.754 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 레버리지: 10배
+2025-08-08 09:04:09.754 INFO  c.t.c.b.BinanceCopyLeaderApplication -    - 수수료율: 0.100%
+2025-08-08 09:05:00.006 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:05:01.367 INFO  c.t.c.b.s.AutoTradeStrategyService - 💰 수익 평가 [HYPEUSDT] - 진입: 40.2249, 현재: 40.7182, 목표: 40.4663, 손절: -0.0804
+2025-08-08 09:05:01.367 INFO  c.t.c.b.s.AutoTradeStrategyService - 🎯 익절 조건 만족 [HYPEUSDT]
+2025-08-08 09:05:01.368 INFO  c.t.c.b.s.AutoTradeStrategyService - 🚀 익절 실행 시작 [HYPEUSDT]
+2025-08-08 09:05:01.412 INFO  c.t.c.b.s.AutoTradeStrategyService - ✅ 주문 취소 완료 [HYPEUSDT]
+2025-08-08 09:05:01.458 INFO  c.t.c.b.s.BinanceFutureTradeService - 포지션 모드 업데이트: 원웨이
+2025-08-08 09:05:01.550 INFO  c.t.c.b.s.BinanceFutureTradeService - ✅ 포지션 청산 완료 [HYPEUSDT] - SELL / 수량: 130.52
+2025-08-08 09:05:01.551 INFO  c.t.c.b.s.AutoTradeStrategyService - ✅ 익절 완료 [HYPEUSDT]
+2025-08-08 09:06:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:07:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:08:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:08:59.998 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:09:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:11:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:11:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:12:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:14:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:15:00.663 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:16:00.011 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:17:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:18:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:18:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:19:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:21:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:21:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:22:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:23:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:25:00.002 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:26:00.008 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:27:00.006 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:28:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:29:00.017 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:30:00.616 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:30:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:32:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:32:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:34:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:34:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:36:00.003 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:37:00.004 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:38:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:38:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:39:59.999 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:41:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:42:00.000 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:43:00.001 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:44:00.008 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
+2025-08-08 09:45:00.588 INFO  c.t.c.b.schedule.AutoTradeScheduler - 📊 급락 추세 감지 기능: 비활성화
